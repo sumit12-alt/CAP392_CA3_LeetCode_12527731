@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0014-longest-common-prefix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0217-contains-duplicate) |
 | [1470-shuffle-the-array](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/1470-shuffle-the-array) |
@@ -35,6 +36,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0344-reverse-string) |
 | [0709-to-lower-case](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0709-to-lower-case) |
@@ -63,4 +65,8 @@
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
