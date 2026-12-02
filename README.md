@@ -39,6 +39,7 @@
 ## Design
 |  |
 | ------- |
+| [0933-number-of-recent-calls](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0933-number-of-recent-calls) |
 | [1603-design-parking-system](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/1603-design-parking-system) |
 ## Simulation
 |  |
@@ -48,4 +49,12 @@
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/1603-design-parking-system) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0933-number-of-recent-calls) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
