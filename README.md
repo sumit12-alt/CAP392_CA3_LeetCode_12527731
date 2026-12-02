@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0014-longest-common-prefix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0217-contains-duplicate) |
+| [0303-range-sum-query-immutable](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0303-range-sum-query-immutable) |
 | [1470-shuffle-the-array](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/1672-richest-customer-wealth) |
@@ -19,6 +20,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
 |  |
@@ -45,6 +47,7 @@
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0303-range-sum-query-immutable) |
 | [0933-number-of-recent-calls](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0933-number-of-recent-calls) |
 | [1603-design-parking-system](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/1603-design-parking-system) |
 ## Simulation
