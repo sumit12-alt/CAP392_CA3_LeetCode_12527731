@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/0217-contains-duplicate) |
+| [1470-shuffle-the-array](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/sumit12-alt/CAP392_CA3_LeetCode_12527731/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
